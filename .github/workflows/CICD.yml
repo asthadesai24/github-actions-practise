@@ -16,7 +16,7 @@ build:
       - name: Build using docker
         run: echo "Building using docker"
 
-  test:
+test:
     runs-on: ubuntu-latest
     steps:
       - name: runninjg test cases
