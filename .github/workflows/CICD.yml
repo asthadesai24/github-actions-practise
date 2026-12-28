@@ -22,7 +22,7 @@ test:
       - name: runninjg test cases
         run: echo " Testing the app"
 
-  deploy:
+deploy:
     runs-on: ubuntu-latest
     steps:
       - name: deploying on the machine
